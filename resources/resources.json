@@ -3482,7 +3482,7 @@
       "featured_order": 1,
       "github": {
         "full_name": "mtvpls/MoonTVPlus",
-        "stars": 3913,
+        "stars": 3926,
         "pushed_at": "2026-12-02T12:23:02Z"
       }
     },
@@ -3532,7 +3532,7 @@
       "featured_order": 2,
       "github": {
         "full_name": "Hiram-Wong/zyfun",
-        "stars": 9233,
+        "stars": 9232,
         "pushed_at": "2026-06-25T14:11:54Z"
       }
     },
@@ -3582,7 +3582,7 @@
       "featured_order": 3,
       "github": {
         "full_name": "Guovin/iptv-api",
-        "stars": 26465,
+        "stars": 26473,
         "pushed_at": "2026-10-14T01:21:43Z"
       }
     },
@@ -3632,8 +3632,8 @@
       "featured_order": 4,
       "github": {
         "full_name": "iptv-org/iptv",
-        "stars": 145972,
-        "pushed_at": "2026-12-07T00:12:54Z"
+        "stars": 146001,
+        "pushed_at": "2026-12-07T06:04:17Z"
       }
     },
     {
@@ -3682,7 +3682,7 @@
       "featured_order": 5,
       "github": {
         "full_name": "fish2018/pansou",
-        "stars": 15494,
+        "stars": 15503,
         "pushed_at": "2026-10-12T06:00:52Z"
       }
     },
@@ -3732,7 +3732,7 @@
       "featured_order": 6,
       "github": {
         "full_name": "jiangrui1994/CloudSaver",
-        "stars": 9504,
+        "stars": 9507,
         "pushed_at": "2026-11-21T15:23:55Z"
       }
     },
@@ -3832,7 +3832,7 @@
       "featured_order": 8,
       "github": {
         "full_name": "open-ani/animeko",
-        "stars": 22383,
+        "stars": 22396,
         "pushed_at": "2026-11-29T03:03:04Z"
       }
     },
@@ -3883,8 +3883,8 @@
       "featured_order": 9,
       "github": {
         "full_name": "Predidit/Kazumi",
-        "stars": 45370,
-        "pushed_at": "2026-12-06T15:41:42Z"
+        "stars": 45407,
+        "pushed_at": "2026-12-07T04:25:34Z"
       }
     },
     {
@@ -3986,8 +3986,8 @@
       "featured_order": 11,
       "github": {
         "full_name": "fish2018/webhtv",
-        "stars": 2004,
-        "pushed_at": "2026-12-06T06:37:13Z"
+        "stars": 2007,
+        "pushed_at": "2026-12-07T05:26:21Z"
       }
     },
     {
@@ -4038,8 +4038,8 @@
       "featured_order": 12,
       "github": {
         "full_name": "Silent1566/webhtv",
-        "stars": 870,
-        "pushed_at": "2026-12-06T15:18:01Z"
+        "stars": 872,
+        "pushed_at": "2026-12-07T07:37:27Z"
       }
     },
     {
@@ -4534,7 +4534,7 @@
       "featured_order": 14,
       "github": {
         "full_name": "FongMi/TV",
-        "stars": 10992,
+        "stars": 11001,
         "pushed_at": "2026-12-06T16:26:09Z"
       }
     },
@@ -5255,7 +5255,7 @@
       "featured": true,
       "github": {
         "full_name": "czy0729/Bangumi",
-        "stars": 6314,
+        "stars": 6321,
         "pushed_at": "2026-12-06T07:16:46Z"
       }
     },
@@ -5643,7 +5643,7 @@
       "featured": true,
       "github": {
         "full_name": "buhanzhe/NativeWasmTv",
-        "stars": 564,
+        "stars": 567,
         "pushed_at": "2026-12-05T03:20:17Z"
       }
     },
@@ -5692,7 +5692,7 @@
       "featured": true,
       "github": {
         "full_name": "qfw66/xiugou-tv",
-        "stars": 502,
+        "stars": 512,
         "pushed_at": "2026-12-06T00:27:27Z"
       }
     },
@@ -5865,7 +5865,7 @@
       "featured": true,
       "github": {
         "full_name": "incldue/CineFlow",
-        "stars": 612,
+        "stars": 613,
         "pushed_at": "2026-12-05T11:10:12Z"
       }
     },
@@ -5912,8 +5912,8 @@
       "featured": true,
       "github": {
         "full_name": "laoma528/ProdClub",
-        "stars": 195,
-        "pushed_at": "2026-12-06T02:17:16Z"
+        "stars": 196,
+        "pushed_at": "2026-12-07T08:04:18Z"
       }
     }
   ]
