@@ -25,7 +25,7 @@
   <!-- resource-count:start -->
 <a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-137_个资源-00A98F?style=flat-square" alt="已收录 137 个资源" height="24"></a>
 <!-- resource-count:end -->
-  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--22-00B4D8?style=flat-square" alt="检测时间 2026-12-22" height="24"></a>
+  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--23-00B4D8?style=flat-square" alt="检测时间 2026-12-23" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/laoma528/awesome-zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/forks"><img src="https://img.shields.io/github/forks/laoma528/awesome-zhuiju-free?style=flat-square&label=Forks&color=38BDF8" alt="GitHub Forks" height="24"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/许可证-CC_BY_4.0-6F42C1?style=flat-square" alt="许可证 CC BY 4.0" height="24"></a>
@@ -103,7 +103,7 @@
 | --- | --- | :---: | :---: | :---: |
 | [剧场tv](<https://www.juchangtv.cc/>) | 热门短剧与剧集（[@zuixindizhi001](<https://github.com/zuixindizhi001>)贡献） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:juchangtv-cc-76 -->🟢&#8288;可&#8288;访问<!-- /availability:juchangtv-cc-76 --> | <!-- availability-date:juchangtv-cc-76 -->2026&#8209;12&#8209;23<!-- /availability-date:juchangtv-cc-76 --> |
 | [多多影视](<https://dduotv01.top/>) | 永久发布地址 `duoduozhuiju.com` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:duoduo-yingshi -->🟢&#8288;可&#8288;访问<!-- /availability:duoduo-yingshi --> | <!-- availability-date:duoduo-yingshi -->2026&#8209;12&#8209;23<!-- /availability-date:duoduo-yingshi --> |
-| [好片严选](<https://haopianwang.com>) | 剔除澳门赌场/棋牌劣质源 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:haopianwang -->🔴&#8288;无法&#8288;访问<!-- /availability:haopianwang --> | <!-- availability-date:haopianwang -->2026&#8209;12&#8209;23<!-- /availability-date:haopianwang --> |
+| [好片严选](<https://haopianwang.com>) | 剔除澳门赌场/棋牌劣质源 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:haopianwang -->🟢&#8288;可&#8288;访问<!-- /availability:haopianwang --> | <!-- availability-date:haopianwang -->2026&#8209;12&#8209;23<!-- /availability-date:haopianwang --> |
 | [看看鸭](<https://www.kankanya.me/>) | 高清无广告新站 | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:kankanya -->🟢&#8288;可&#8288;访问<!-- /availability:kankanya --> | <!-- availability-date:kankanya -->2026&#8209;12&#8209;23<!-- /availability-date:kankanya --> |
 | [创享影视](<https://cxys1.top/>) | 无广告三网高峰秒播（[@zxaay](<https://github.com/zxaay>)贡献） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ys-cxkjg-cn-39 -->🟢&#8288;可&#8288;访问<!-- /availability:ys-cxkjg-cn-39 --> | <!-- availability-date:ys-cxkjg-cn-39 -->2026&#8209;12&#8209;23<!-- /availability-date:ys-cxkjg-cn-39 --> |
 | [洛雪TV](<https://tv.lxyy.club/>) | 4K无广告（[@anyongki](<https://github.com/anyongki>)贡献） | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:tv-lxyy-club-36 -->🟢&#8288;可&#8288;访问<!-- /availability:tv-lxyy-club-36 --> | <!-- availability-date:tv-lxyy-club-36 -->2026&#8209;12&#8209;23<!-- /availability-date:tv-lxyy-club-36 --> |
